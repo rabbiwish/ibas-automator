@@ -1,5 +1,5 @@
 {
-  "latest_version": "3.1.1",
-  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v3.1.1/iBAS_Automator_Setup.exe",
-  "release_notes": "১. iBAS++ Workflow Automator v3.1.1 (হটফিক্স — নতুন iBAS++ DDO ড্রপডাউন সাপোর্ট)\n২. Online Pay Bill Approval পেজে iBAS++-এর নতুন <select> ('Select DDO') ও Select2/ibasDropdown পূর্ণাঙ্গ সাপোর্ট যুক্ত\n৩. পুরোনো #DDO_ID এবং নতুন <select> উভয় ফরম্যাটেই অটো-ডিটেকশন ও লোড-বেজড সিলেকশন\n৪. Post-Approval ও Standalone EFT Order Entry (v3.1.0) সহ সকল ফিচার অক্ষুণ্ণ"
+  "latest_version": "3.1.2",
+  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v3.1.2/iBAS_Automator_Setup.exe",
+  "release_notes": "১. iBAS++ Workflow Automator v3.1.2 (হটফিক্স — Staff Bill Approval নতুন Select2 #POST_ID সাপোর্ট)\n২. Approve Staff Bill পেজে iBAS++-এর নতুন <select id='POST_ID' class='ibasdropdown dropdown select2-hidden-accessible'> পূর্ণাঙ্গ সাপোর্ট\n৩. ibasDropdown().setValue() দিয়ে DDO, Fiscal Year, Month ও Work Section নির্ভুলভাবে সিলেক্ট ও রিস্টোর\n৪. বিল্ট-ইন certifi SSL CA বান্ডেলসহ ১-ক্লিক অটো-আপডেট, Online Pay Bill ও Post-Approval EFT Order অক্ষুণ্ণ"
 }

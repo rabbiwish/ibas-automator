@@ -1,5 +1,5 @@
 {
-  "latest_version": "3.1.2",
-  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v3.1.2/iBAS_Automator_Setup.exe",
-  "release_notes": "১. iBAS++ Workflow Automator v3.1.2 (হটফিক্স — Staff Bill Approval নতুন Select2 #POST_ID সাপোর্ট)\n২. Approve Staff Bill পেজে iBAS++-এর নতুন <select id='POST_ID' class='ibasdropdown dropdown select2-hidden-accessible'> পূর্ণাঙ্গ সাপোর্ট\n৩. ibasDropdown().setValue() দিয়ে DDO, Fiscal Year, Month ও Work Section নির্ভুলভাবে সিলেক্ট ও রিস্টোর\n৪. বিল্ট-ইন certifi SSL CA বান্ডেলসহ ১-ক্লিক অটো-আপডেট, Online Pay Bill ও Post-Approval EFT Order অক্ষুণ্ণ"
+  "latest_version": "3.1.3",
+  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v3.1.3/iBAS_Automator_Setup.exe",
+  "release_notes": "১. iBAS++ Workflow Automator v3.1.3 (হটফিক্স — Staff Bill SweetAlert2 'i Information' পপআপ ফিক্স)\n২. Staff Bill Approval-এ নতুন SweetAlert2 পপআপের #swal2-content ও .swal2-content থেকে আসল মেসেজ সঠিকভাবে পড়া\n৩. 'Approved Successfully' / 'Bill Approved' / 'Saved Successfully' সাকসেস পপআপ ভুলভাবে 'ব্যর্থ: i Information' দেখানোর সমস্যা স্থায়ীভাবে সমাধান\n৪. নতুন Select2 DDO ড্রপডাউন, Post-Approval EFT Order ও certifi ১-ক্লিক অটো-আপডেট অক্ষুণ্ণ"
 }

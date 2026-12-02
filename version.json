@@ -1,5 +1,5 @@
 {
-  "latest_version": "3.1.3",
-  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v3.1.3/iBAS_Automator_Setup.exe",
-  "release_notes": "১. iBAS++ Workflow Automator v3.1.3 (হটফিক্স — Staff Bill SweetAlert2 'i Information' পপআপ ফিক্স)\n২. Staff Bill Approval-এ নতুন SweetAlert2 পপআপের #swal2-content ও .swal2-content থেকে আসল মেসেজ সঠিকভাবে পড়া\n৩. 'Approved Successfully' / 'Bill Approved' / 'Saved Successfully' সাকসেস পপআপ ভুলভাবে 'ব্যর্থ: i Information' দেখানোর সমস্যা স্থায়ীভাবে সমাধান\n৪. নতুন Select2 DDO ড্রপডাউন, Post-Approval EFT Order ও certifi ১-ক্লিক অটো-আপডেট অক্ষুণ্ণ"
+  "latest_version": "3.1.4",
+  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v3.1.4/iBAS_Automator_Setup.exe",
+  "release_notes": "১. iBAS++ Workflow Automator v3.1.4 (হটফিক্স — Staff Bill Approval 'Ok'/'Continue' ভুয়া এরর ও মাঝপথে স্টপ ফিক্স)\n২. পপআপে শুধু 'Ok' বা 'Continue' এলেও টেবিল থেকে বিল সরে যাওয়া/ডিজেবল হওয়া যাচাই করে সঠিকভাবে 'সফল (Approved)' হিসেবে চিহ্নিত করবে\n৩. কোনো ১টি বিলে কনফার্মেশন পপআপ অস্পষ্ট থাকলেও পুরো প্রসেস আর মাঝপথে স্টপ হবে না — পরবর্তী সব বিল ও DDO নিরবচ্ছিন্নভাবে সম্পন্ন করবে"
 }

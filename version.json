@@ -1,5 +1,5 @@
 {
-  "latest_version": "3.1.4",
-  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v3.1.4/iBAS_Automator_Setup.exe",
-  "release_notes": "১. iBAS++ Workflow Automator v3.1.4 (হটফিক্স — Staff Bill Approval 'Ok'/'Continue' ভুয়া এরর ও মাঝপথে স্টপ ফিক্স)\n২. পপআপে শুধু 'Ok' বা 'Continue' এলেও টেবিল থেকে বিল সরে যাওয়া/ডিজেবল হওয়া যাচাই করে সঠিকভাবে 'সফল (Approved)' হিসেবে চিহ্নিত করবে\n৩. কোনো ১টি বিলে কনফার্মেশন পপআপ অস্পষ্ট থাকলেও পুরো প্রসেস আর মাঝপথে স্টপ হবে না — পরবর্তী সব বিল ও DDO নিরবচ্ছিন্নভাবে সম্পন্ন করবে"
+  "latest_version": "3.2.0",
+  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v3.2.0/iBAS_Automator_Setup.exe",
+  "release_notes": "১. নতুন ফিচার: Staff Bill EFT Order Entry (STAFF EFT ORDER অটোমেশন) — v3.2.0\n২. ব্রাউজারে ইউজারের সিলেক্ট করা Fiscal Year ও Month of Accounting সংরক্ষণ করে সব DDO (#POST_ID) ঘুরে ক্লিকেবল Save বাটন খোঁজে\n৩. শুরুতেই Set Payment Date ইনপুট নিয়ে Apply All -> Save -> Yes ('Are you sure to send the EFT data?') -> Ok ('EFT Order saved successfully.') স্বয়ংক্রিয়ভাবে সম্পন্ন করে\n৪. Save বাটন না থাকলে Cancel (#btnCancel) চেপে দ্রুত পরের DDO-তে চলে যায় এবং শেষে CSV রিপোর্ট সংরক্ষণ করে"
 }

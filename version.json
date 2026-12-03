@@ -1,5 +1,5 @@
 {
-  "latest_version": "3.2.2",
-  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v3.2.2/iBAS_Automator_Setup.exe",
-  "release_notes": "১. নতুন অফিসিয়াল লগো ও Windows আইকন (Royal Treasury Crest) যুক্ত করা হয়েছে — v3.2.2\n২. ইন্সটলার (Setup.exe), পিসির ডেস্কটপ ও স্টার্ট মেনু শর্টকাট, টাস্কবার এবং অ্যাপের উইন্ডো টাইটেলবারে নতুন আইকন স্বয়ংক্রিয়ভাবে দেখাবে\n৩. পূর্বের সব আপডেট (EFT Order Entry Ok পপআপ ফিক্স ও Staff Bill EFT Order Entry) সংযুক্ত আছে"
+  "latest_version": "3.2.3",
+  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v3.2.3/iBAS_Automator_Setup.exe",
+  "release_notes": "১. Fast Approve Safe Adjustment ('Y') বড় আপগ্রেড (v3.2.3): এখন স্বয়ংক্রিয়ভাবে ১ থেকে শেষ পেজ পর্যন্ত মাল্টি-পেজ ও মাল্টি-রাউন্ড (রাউন্ড #1, #2, ...) অটোমেশন চলে\n২. প্রতিটি Approve ক্লিকের মাঝে আল্ট্রা-ফাস্ট ১০ মিলিসেকেন্ড (10ms) স্পিড যুক্ত করা হয়েছে\n৩. প্রতিটি রাউন্ডের শুরুতে অটো পেজ ১ রিসেট, পেজ সিগনেচার লোড ওয়েট (waitLoad) এবং কোনো রেকর্ড বাকি না থাকা পর্যন্ত স্বয়ংক্রিয়ভাবে চালিয়ে শেষে সম্পূর্ণ রিপোর্ট ও CSV অডিট লগ সেভ করে"
 }

@@ -1,5 +1,5 @@
 {
-  "latest_version": "3.2.1",
-  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v3.2.1/iBAS_Automator_Setup.exe",
-  "release_notes": "১. EFT Order Entry ফিক্স (v3.2.1): Submit বাটনে ক্লিক করার পর Information ('EFT Order Saved for ...') পপআপের Ok বাটন না ক্লিক হওয়ার সমস্যা স্থায়ীভাবে সমাধান করা হয়েছে\n২. SweetAlert2 (.swal2-popup), SweetAlert v2.1 (.swal-modal), SweetAlert v1 (.sweet-alert) ও কাস্টম iBAS++ MessageBox — সব ধরনের Ok পপআপেই মাল্টি-ফ্রেম ডিটেকশন, মাউস/পয়েন্টার ইভেন্ট, Playwright নেটিভ ক্লিক ও Enter ফলব্যাক যুক্ত করা হয়েছে\n৩. Staff Bill EFT Order Entry পপআপ হ্যান্ডলারেও একই উন্নত ডিটেকশন যুক্ত করা হয়েছে"
+  "latest_version": "3.2.2",
+  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v3.2.2/iBAS_Automator_Setup.exe",
+  "release_notes": "১. নতুন অফিসিয়াল লগো ও Windows আইকন (Royal Treasury Crest) যুক্ত করা হয়েছে — v3.2.2\n২. ইন্সটলার (Setup.exe), পিসির ডেস্কটপ ও স্টার্ট মেনু শর্টকাট, টাস্কবার এবং অ্যাপের উইন্ডো টাইটেলবারে নতুন আইকন স্বয়ংক্রিয়ভাবে দেখাবে\n৩. পূর্বের সব আপডেট (EFT Order Entry Ok পপআপ ফিক্স ও Staff Bill EFT Order Entry) সংযুক্ত আছে"
 }

@@ -1,5 +1,5 @@
 {
-  "latest_version": "3.2.3",
-  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v3.2.3/iBAS_Automator_Setup.exe",
-  "release_notes": "১. Fast Approve Safe Adjustment ('Y') বড় আপগ্রেড (v3.2.3): এখন স্বয়ংক্রিয়ভাবে ১ থেকে শেষ পেজ পর্যন্ত মাল্টি-পেজ ও মাল্টি-রাউন্ড (রাউন্ড #1, #2, ...) অটোমেশন চলে\n২. প্রতিটি Approve ক্লিকের মাঝে আল্ট্রা-ফাস্ট ১০ মিলিসেকেন্ড (10ms) স্পিড যুক্ত করা হয়েছে\n৩. প্রতিটি রাউন্ডের শুরুতে অটো পেজ ১ রিসেট, পেজ সিগনেচার লোড ওয়েট (waitLoad) এবং কোনো রেকর্ড বাকি না থাকা পর্যন্ত স্বয়ংক্রিয়ভাবে চালিয়ে শেষে সম্পূর্ণ রিপোর্ট ও CSV অডিট লগ সেভ করে"
+  "latest_version": "3.3.0",
+  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v3.3.0/iBAS_Automator_Setup.exe",
+  "release_notes": "১. সম্পূর্ণ নতুন UI রিডিজাইন (Nordic Top-Nav Studio — v3.3.0): ভারী সাইডবার ও নিয়ন বর্ডার বাদ দিয়ে একদম ক্লিন, লাইট ও এলিগ্যান্ট টপ-নেভিগেশন ডিজাইন\n২. উপরে স্লিক সেগমেন্টেড ট্যাব বার (সব ৬টি ওয়ার্কফ্লো ১ ক্লিকে) + লাইভ Chrome Port 9222 পিল + Reports ও Settings মেনু\n৩. ১০০% ফুল-উইডথ অ্যাকশন রিবন, ৪-কলামের কমপ্যাক্ট স্ট্যাটাস স্ট্রিপ, প্রশস্ত DDO/বিল টেবিল এবং ডার্ক স্লেট লাইভ কনসোল লগ\n৪. বোনাস ফিক্স: ব্যাকগ্রাউন্ডে Chrome চালু থাকলেও 'Open Chrome' ক্লিক করলে নতুন ভিজিবল Chrome উইন্ডো সামনে চলে আসবে"
 }

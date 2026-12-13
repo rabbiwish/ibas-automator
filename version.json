@@ -1,5 +1,5 @@
 {
-  "latest_version": "3.3.0",
-  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v3.3.0/iBAS_Automator_Setup.exe",
-  "release_notes": "১. সম্পূর্ণ নতুন UI রিডিজাইন (Nordic Top-Nav Studio — v3.3.0): ভারী সাইডবার ও নিয়ন বর্ডার বাদ দিয়ে একদম ক্লিন, লাইট ও এলিগ্যান্ট টপ-নেভিগেশন ডিজাইন\n২. উপরে স্লিক সেগমেন্টেড ট্যাব বার (সব ৬টি ওয়ার্কফ্লো ১ ক্লিকে) + লাইভ Chrome Port 9222 পিল + Reports ও Settings মেনু\n৩. ১০০% ফুল-উইডথ অ্যাকশন রিবন, ৪-কলামের কমপ্যাক্ট স্ট্যাটাস স্ট্রিপ, প্রশস্ত DDO/বিল টেবিল এবং ডার্ক স্লেট লাইভ কনসোল লগ\n৪. বোনাস ফিক্স: ব্যাকগ্রাউন্ডে Chrome চালু থাকলেও 'Open Chrome' ক্লিক করলে নতুন ভিজিবল Chrome উইন্ডো সামনে চলে আসবে"
+  "latest_version": "4.0.0",
+  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v4.0.0/iBAS_Automator_Setup.exe",
+  "release_notes": "১. মেজর আপগ্রেড (v4.0.0): সম্পূর্ণ ৬০fps অ্যানিমেটেড WebView2 ডেস্কটপ UI (Nordic Light + Midnight Obsidian Dark থিম টগল সহ)\n২. স্মুথ স্লাইডিং ট্যাব পিল, পেজ ফেড-স্লাইড ট্রানজিশন, কাউন্ট-আপ KPI নম্বর, পালসিং Chrome স্ট্যাটাস বিকন, রানিং শিমার বার, গ্লাস মডাল এবং লাইভ টোস্ট নোটিফিকেশন\n৩. ১ ক্লিকে লাইট (Nordic) ও ডার্ক (Midnight Obsidian) থিম পরিবর্তন ও অটো-সেভ সুবিধা\n৪. পূর্বের সকল অটোমেশন ওয়ার্কফ্লো (Pay Fixation, Online Pay Bill, EFT Order, Staff Bill, Staff EFT, Fast Approve 'Y' 10ms) ও ব্যাকগ্রাউন্ড Chrome ফিক্স সম্পূর্ণ সংযুক্ত"
 }

@@ -1,5 +1,5 @@
 {
-  "latest_version": "4.0.0",
-  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v4.0.0/iBAS_Automator_Setup.exe",
-  "release_notes": "১. মেজর আপগ্রেড (v4.0.0): সম্পূর্ণ ৬০fps অ্যানিমেটেড WebView2 ডেস্কটপ UI (Nordic Light + Midnight Obsidian Dark থিম টগল সহ)\n২. স্মুথ স্লাইডিং ট্যাব পিল, পেজ ফেড-স্লাইড ট্রানজিশন, কাউন্ট-আপ KPI নম্বর, পালসিং Chrome স্ট্যাটাস বিকন, রানিং শিমার বার, গ্লাস মডাল এবং লাইভ টোস্ট নোটিফিকেশন\n৩. ১ ক্লিকে লাইট (Nordic) ও ডার্ক (Midnight Obsidian) থিম পরিবর্তন ও অটো-সেভ সুবিধা\n৪. পূর্বের সকল অটোমেশন ওয়ার্কফ্লো (Pay Fixation, Online Pay Bill, EFT Order, Staff Bill, Staff EFT, Fast Approve 'Y' 10ms) ও ব্যাকগ্রাউন্ড Chrome ফিক্স সম্পূর্ণ সংযুক্ত"
+  "latest_version": "4.0.1",
+  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v4.0.1/iBAS_Automator_Setup.exe",
+  "release_notes": "১. জরুরি হটফিক্স (v4.0.1): v4.0.0 ওপেন করার সময় 'Not Responding' / ফ্রিজ হওয়ার সমস্যা স্থায়ীভাবে সমাধান করা হয়েছে\n২. pywebview-এর সার্কুলার `js_api` অবজেক্ট (IBASJsApi) ও `evaluate_js()` ডেডলক দূর করে ১০০% ডেডলক-মুক্ত ইভেন্ট কিউ (`poll_events`) যুক্ত করা হয়েছে\n৩. এখন ৪ জিবি ও ১৬ জিবি সব পিসিতেই ২ সেকেন্ডে স্মুথ ৬০fps অ্যানিমেটেড UI (Nordic Light + Dark) চালু হবে"
 }

@@ -1,5 +1,5 @@
 {
-  "latest_version": "4.0.1",
-  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v4.0.1/iBAS_Automator_Setup.exe",
-  "release_notes": "১. জরুরি হটফিক্স (v4.0.1): v4.0.0 ওপেন করার সময় 'Not Responding' / ফ্রিজ হওয়ার সমস্যা স্থায়ীভাবে সমাধান করা হয়েছে\n২. pywebview-এর সার্কুলার `js_api` অবজেক্ট (IBASJsApi) ও `evaluate_js()` ডেডলক দূর করে ১০০% ডেডলক-মুক্ত ইভেন্ট কিউ (`poll_events`) যুক্ত করা হয়েছে\n৩. এখন ৪ জিবি ও ১৬ জিবি সব পিসিতেই ২ সেকেন্ডে স্মুথ ৬০fps অ্যানিমেটেড UI (Nordic Light + Dark) চালু হবে"
+  "latest_version": "4.0.2",
+  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v4.0.2/iBAS_Automator_Setup.exe",
+  "release_notes": "১. জরুরি ফিক্স (v4.0.2): ১টি বিল অ্যাপ্রুভ হওয়ার পর 'SpeedSettings.__init__() got an unexpected keyword argument safety_timeout_sec' এরর দেখিয়ে অটোমেশন বন্ধ হয়ে যাওয়ার সমস্যা সম্পূর্ণ সমাধান করা হয়েছে\n২. স্ক্যান শেষে কনফার্মেশন ডায়ালগে (Online Pay Bill ও Staff Bill) সঠিক DDO ও বিল সংখ্যা দেখানোর ফিক্স যুক্ত করা হয়েছে"
 }

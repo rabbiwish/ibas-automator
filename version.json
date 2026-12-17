@@ -1,5 +1,5 @@
 {
-  "latest_version": "4.0.2",
-  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v4.0.2/iBAS_Automator_Setup.exe",
-  "release_notes": "১. জরুরি ফিক্স (v4.0.2): ১টি বিল অ্যাপ্রুভ হওয়ার পর 'SpeedSettings.__init__() got an unexpected keyword argument safety_timeout_sec' এরর দেখিয়ে অটোমেশন বন্ধ হয়ে যাওয়ার সমস্যা সম্পূর্ণ সমাধান করা হয়েছে\n২. স্ক্যান শেষে কনফার্মেশন ডায়ালগে (Online Pay Bill ও Staff Bill) সঠিক DDO ও বিল সংখ্যা দেখানোর ফিক্স যুক্ত করা হয়েছে"
+  "latest_version": "4.0.3",
+  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v4.0.3/iBAS_Automator_Setup.exe",
+  "release_notes": "১. নতুন আধুনিক লোগো আপডেট (Nordic Flow Check — v4.0.3): বর্তমান Nordic Light ও Midnight Dark ইন্টারফেসের সাথে মানানসই নতুন রয়্যাল ব্লু + এমারেল্ড লোগো যুক্ত করা হয়েছে\n২. অ্যাপের Top-Nav হেডার, Windows টাস্কবার, ডেস্কটপ ও স্টার্ট মেনু শর্টকাট এবং সেটআপ ইন্সটলার — সর্বত্র নতুন আইকন দেখাবে"
 }

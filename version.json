@@ -1,6 +1,6 @@
 {
-  "latest_version": "5.0.0",
-  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v5.0.0/iBAS_Automator_Setup.exe",
-  "sha256": "f25ee22f278b55a79b57241693071cf440d7d4431ac979426113f7ac78945e4c",
-  "release_notes": "১. পুরো অ্যাপ নতুন করে লেখা হয়েছে, নতুন ইন্টারফেসসহ\n২. স্ক্যানের পর কোন DDO বা বিল অনুমোদন হবে তা বেছে নেওয়া যায়\n৩. পোর্টালে প্রমাণ না পেলে কোনো বিল আর “অনুমোদিত” লেখা হয় না, অ্যাপ থেমে জিজ্ঞাসা করে\n৪. আগের সব কাজের ইতিহাস অ্যাপেই খোঁজা যায়\n৫. আপডেট ইনস্টলের আগে ফাইলের SHA-256 মেলানো হয়\n৬. “Y” রেকর্ড অনুমোদন আগের চেয়ে অনেক দ্রুত: পুরো পেজ একবারে যাচাই হয়"
+  "latest_version": "5.0.1",
+  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v5.0.1/iBAS_Automator_Setup.exe",
+  "sha256": "0a74c29f59b6e45d8127311b55564ff6357febd104d5710986697978f7354d18",
+  "release_notes": "১. লাইসেন্স কী বদলানো হয়েছে। আপডেটের পর অ্যাপ একবার নতুন কী চাইবে, অ্যাডমিনের কাছ থেকে নিন\n২. Program Files-এ ইনস্টল করা অ্যাপে সেটিংস ও লাইসেন্স সেভ না হওয়ার সমস্যা ঠিক করা হয়েছে"
 }

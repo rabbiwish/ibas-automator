@@ -1,5 +1,6 @@
 {
-  "latest_version": "4.0.4",
-  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v4.0.4/iBAS_Automator_Setup.exe",
-  "release_notes": "১. EFT Order Entry কনফিগারেশন মডাল ফিক্স (v4.0.4): Fiscal Year, Month ও Ministry ড্রপডাউন ফাঁকা দেখানোর সমস্যা সম্পূর্ণ সমাধান করা হয়েছে\n২. মডালে Payee Type ও Entry Status ড্রপডাউন এবং Fiscal Year পরিবর্তন করলে Month স্বয়ংক্রিয়ভাবে আপডেট হওয়ার সুবিধা যুক্ত করা হয়েছে"
+  "latest_version": "5.0.0",
+  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v5.0.0/iBAS_Automator_Setup.exe",
+  "sha256": "f25ee22f278b55a79b57241693071cf440d7d4431ac979426113f7ac78945e4c",
+  "release_notes": "১. পুরো অ্যাপ নতুন করে লেখা হয়েছে, নতুন ইন্টারফেসসহ\n২. স্ক্যানের পর কোন DDO বা বিল অনুমোদন হবে তা বেছে নেওয়া যায়\n৩. পোর্টালে প্রমাণ না পেলে কোনো বিল আর “অনুমোদিত” লেখা হয় না, অ্যাপ থেমে জিজ্ঞাসা করে\n৪. আগের সব কাজের ইতিহাস অ্যাপেই খোঁজা যায়\n৫. আপডেট ইনস্টলের আগে ফাইলের SHA-256 মেলানো হয়\n৬. “Y” রেকর্ড অনুমোদন আগের চেয়ে অনেক দ্রুত: পুরো পেজ একবারে যাচাই হয়"
 }

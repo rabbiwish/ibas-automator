@@ -1,6 +1,6 @@
 {
-  "latest_version": "5.0.1",
-  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v5.0.1/iBAS_Automator_Setup.exe",
-  "sha256": "0a74c29f59b6e45d8127311b55564ff6357febd104d5710986697978f7354d18",
-  "release_notes": "১. লাইসেন্স কী বদলানো হয়েছে। আপডেটের পর অ্যাপ একবার নতুন কী চাইবে, অ্যাডমিনের কাছ থেকে নিন\n২. Program Files-এ ইনস্টল করা অ্যাপে সেটিংস ও লাইসেন্স সেভ না হওয়ার সমস্যা ঠিক করা হয়েছে"
+  "latest_version": "5.0.2",
+  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v5.0.2/iBAS_Automator_Setup.exe",
+  "sha256": "55245498dbb8ca8e1bb1fadd9c4b4340a9bb07542c07a403223b3ba6abf1e9ac",
+  "release_notes": "১. আপডেটের সময় “unable to automatically close all applications” বার্তা আসার সমস্যা ঠিক করা হয়েছে\n২. 5.0.0 থেকে আপডেট করলে অ্যাপ একবার নতুন লাইসেন্স কী চাইবে, অ্যাডমিনের কাছ থেকে নিন"
 }

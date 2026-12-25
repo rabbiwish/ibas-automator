@@ -1,6 +1,6 @@
 {
-  "latest_version": "5.0.2",
-  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v5.0.2/iBAS_Automator_Setup.exe",
-  "sha256": "55245498dbb8ca8e1bb1fadd9c4b4340a9bb07542c07a403223b3ba6abf1e9ac",
-  "release_notes": "১. আপডেটের সময় “unable to automatically close all applications” বার্তা আসার সমস্যা ঠিক করা হয়েছে\n২. 5.0.0 থেকে আপডেট করলে অ্যাপ একবার নতুন লাইসেন্স কী চাইবে, অ্যাডমিনের কাছ থেকে নিন"
+  "latest_version": "5.1.0",
+  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v5.1.0/iBAS_Automator_Setup.exe",
+  "sha256": "043832d8f6456865e305d54e3db7884cecaf086a9a63187f054b2e16a9322b2f",
+  "release_notes": "১. নতুন “রেকর্ড” পাতা: অ্যাপের Chrome-এ হাতে করা কাজের সময়, বাটন ও পোর্টালের উত্তর রেকর্ড হয়, দিনের গণনা দেখা ও CSV করা যায়\n২. রেকর্ডিং শুরুতে বন্ধ থাকে, চাইলে চালু করবেন। তথ্য শুধু আপনার কম্পিউটারে থাকে, পাসওয়ার্ড ও OTP রেকর্ড হয় না\n৩. রেকর্ডিং নতুন সুবিধা, আসল পোর্টালে এখনো যাচাই হয়নি। গণনা নিজে মিলিয়ে নিন\n৪. 5.0.0 থেকে আপডেট করলে অ্যাপ একবার নতুন লাইসেন্স কী চাইবে, অ্যাডমিনের কাছ থেকে নিন"
 }

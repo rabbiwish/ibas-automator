@@ -1,6 +1,6 @@
 {
-  "latest_version": "5.1.4",
-  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v5.1.4/iBAS_Automator_Setup.exe",
-  "sha256": "c5f404dd77deac815cd46f04fb6c32c95f49c7df6ccab7603f3a53c71fe78487",
-  "release_notes": "১. বিল না থাকা DDO-তে পোর্টাল Error দেখালেও স্ক্যান আর থামবে না, পরের DDO-তে চলে যাবে\n২. ৫.১.৩-এর পেজ চেনার সমাধান (Online Pay Bill Approval, EFT Order, Staff EFT Order) এতেও আছে"
+  "latest_version": "5.1.5",
+  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v5.1.5/iBAS_Automator_Setup.exe",
+  "sha256": "0b71f1926b1d523d10cb37f33de2ca293b151d7453301cf46c6a954ee3c61cb6",
+  "release_notes": "১. স্ক্যানে কোন DDO-তে কত সময় লাগছে তার হিসাব রাখে: ibas_scan_report.json (নাম, NID বা টাকার মান থাকে না)\n২. স্ক্যান ফলাফলের নিচে ফাইলটির ঠিকানা দেখায়\n৩. স্ক্যানের গতি এই ভার্সনে বদলায়নি; গতি বাড়ানোর আগে এই হিসাব দরকার"
 }

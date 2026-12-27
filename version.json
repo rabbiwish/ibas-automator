@@ -1,6 +1,6 @@
 {
-  "latest_version": "5.1.2",
-  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v5.1.2/iBAS_Automator_Setup.exe",
-  "sha256": "6b752727967cf111eaa651e41d9ced20a71d91c21780a725cffc5563bc4b0d30",
-  "release_notes": "১. সেটিংসে নতুন সুইচ “পরীক্ষার পেজে কাজ করুন”: নমুনা HTML পেজে অ্যাপ চালিয়ে দেখা যায়। শুরুতে বন্ধ থাকে\n২. স্টাফ বিল অনুমোদনের পর শুধু সেই DDO-গুলোর Staff EFT অর্ডারে যাওয়া যায় (5.1.1)\n৩. “রেকর্ড” পাতা: হাতে করা কাজের রেকর্ড (5.1.0), আসল পোর্টালে এখনো যাচাই হয়নি\n৪. 5.0.0 থেকে আপডেট করলে অ্যাপ একবার নতুন লাইসেন্স কী চাইবে, অ্যাডমিনের কাছ থেকে নিন"
+  "latest_version": "5.1.3",
+  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v5.1.3/iBAS_Automator_Setup.exe",
+  "sha256": "fe816dd87af0e37241af2707a012a82ca0c26e87dfdeb91ec2010ed4cd851d11",
+  "release_notes": "১. অনলাইন পে বিল অনুমোদন (Online Pay Bill Approval) পেজ ডিটেকশন ফিক্স (5.1.3): পোর্টালে পেজ খোলা থাকার পরও 'পেজটি পাওয়া যায়নি' দেখানোর সমস্যা স্থায়ীভাবে সমাধান করা হয়েছে\n২. EFT Order Entry (Pay Bill EFT) ও Staff EFT Order ফিক্স: Select2 হাইড করা DDO ড্রপডাউন (#ddoId) থাকলেও এখন পেজটি সঠিকভাবে শনাক্ত হবে\n৩. পূর্বের সব সুবিধা (সেটিংসে পরীক্ষার পেজ সুইচ, Staff Bill -> Staff EFT চেইনিং) অক্ষুণ্ণ আছে"
 }

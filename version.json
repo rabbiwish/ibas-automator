@@ -1,6 +1,6 @@
 {
-  "latest_version": "5.1.3",
-  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v5.1.3/iBAS_Automator_Setup.exe",
-  "sha256": "fe816dd87af0e37241af2707a012a82ca0c26e87dfdeb91ec2010ed4cd851d11",
-  "release_notes": "১. অনলাইন পে বিল অনুমোদন (Online Pay Bill Approval) পেজ ডিটেকশন ফিক্স (5.1.3): পোর্টালে পেজ খোলা থাকার পরও 'পেজটি পাওয়া যায়নি' দেখানোর সমস্যা স্থায়ীভাবে সমাধান করা হয়েছে\n২. EFT Order Entry (Pay Bill EFT) ও Staff EFT Order ফিক্স: Select2 হাইড করা DDO ড্রপডাউন (#ddoId) থাকলেও এখন পেজটি সঠিকভাবে শনাক্ত হবে\n৩. পূর্বের সব সুবিধা (সেটিংসে পরীক্ষার পেজ সুইচ, Staff Bill -> Staff EFT চেইনিং) অক্ষুণ্ণ আছে"
+  "latest_version": "5.1.4",
+  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v5.1.4/iBAS_Automator_Setup.exe",
+  "sha256": "c5f404dd77deac815cd46f04fb6c32c95f49c7df6ccab7603f3a53c71fe78487",
+  "release_notes": "১. বিল না থাকা DDO-তে পোর্টাল Error দেখালেও স্ক্যান আর থামবে না, পরের DDO-তে চলে যাবে\n২. ৫.১.৩-এর পেজ চেনার সমাধান (Online Pay Bill Approval, EFT Order, Staff EFT Order) এতেও আছে"
 }

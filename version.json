@@ -1,6 +1,6 @@
 {
-  "latest_version": "5.5.1",
-  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v5.5.1/iBAS_Automator_Setup.exe",
-  "sha256": "6fa97931eaf5da594cbc396dbab4cac2decb3405c7524fc7dbd20873a41938f2",
-  "release_notes": "১. স্টাফ বিল অনুমোদনের স্ক্যান ধীর হওয়ার সমস্যা ঠিক করা হয়েছে: পোর্টালে তালিকা এখন সবসময় সরাসরি সার্ভার থেকে আসবে\n২. স্ক্যানের বিবরণে দেখাবে 'দ্রুত পদ্ধতি' নাকি 'ধীর পদ্ধতি' চলছে"
+  "latest_version": "5.6.0",
+  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v5.6.0/iBAS_Automator_Setup.exe",
+  "sha256": "c0164ad2ea81a4ae86d9b6d8f48486a68914b5b33e97c437e1cafdc1a7910100",
+  "release_notes": "১. পেনশনার এরিয়ার বিল ও নিরাপদ রেকর্ড (Y) অনুমোদনে এখন একসাথে ২০টি পর্যন্ত অনুমোদন যায়\n২. প্রথমবার '১টি বিল পরীক্ষা' দিয়ে, তারপর ২০-৩০টি চালিয়ে পোর্টালে মিলিয়ে দেখুন\n৩. সার্ভার আটকে গেলে কিছু বিল 'যাচাই প্রয়োজন' হতে পারে"
 }

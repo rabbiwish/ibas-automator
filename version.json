@@ -1,6 +1,6 @@
 {
-  "latest_version": "5.1.5",
-  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v5.1.5/iBAS_Automator_Setup.exe",
-  "sha256": "0b71f1926b1d523d10cb37f33de2ca293b151d7453301cf46c6a954ee3c61cb6",
-  "release_notes": "১. স্ক্যানে কোন DDO-তে কত সময় লাগছে তার হিসাব রাখে: ibas_scan_report.json (নাম, NID বা টাকার মান থাকে না)\n২. স্ক্যান ফলাফলের নিচে ফাইলটির ঠিকানা দেখায়\n৩. স্ক্যানের গতি এই ভার্সনে বদলায়নি; গতি বাড়ানোর আগে এই হিসাব দরকার"
+  "latest_version": "5.3.0",
+  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v5.3.0/iBAS_Automator_Setup.exe",
+  "sha256": "2fbe0b14af6c1593433c591a0bee99d9bbe8029505c60c4a0268db402c5af2c8",
+  "release_notes": "১. পে বিল, স্টাফ বিল ও দুই ধরনের EFT অর্ডারের তালিকা সরাসরি সার্ভার থেকে আসে, স্ক্যান অনেক দ্রুত (Staff EFT-র তালিকা পোর্টালেই ধীর, কয়েক মিনিট লাগতে পারে)\n২. অনুমোদন হলো কি না সার্ভারের উত্তর ও তালিকা দেখে ঠিক হয়\n৩. 'No bill found' দেখানো DDO-তে আর আটকায় না\n৪. পে বিলের অঙ্ক আগের মাসের থেকে আলাদা হলে অ্যাপ অনুমোদন করে না, নিজে দেখে করতে হবে\n৫. আগে পোর্টালে Fiscal Year ও মাস বেছে নিন, আর প্রথমবার Test 1 Item দিয়ে মিলিয়ে দেখুন"
 }

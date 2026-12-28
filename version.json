@@ -1,6 +1,6 @@
 {
-  "latest_version": "5.7.1",
-  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v5.7.1/iBAS_Automator_Setup.exe",
-  "sha256": "83902dd1aeed361600ddd644976dd6edfb243f7beed6144c7050c1bb5b5c80d0",
-  "release_notes": "১. নিরাপদ রেকর্ড অনুমোদন (Y) অনেক দ্রুত: পাতার সব Approve এক ধাপে চাপা হয়\n২. Stop চাপলে চলতি পাতাটি শেষ হয়ে থামবে\n৩. প্রথমবার পোর্টালে ফলাফল মিলিয়ে দেখুন"
+  "latest_version": "5.7.2",
+  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v5.7.2/iBAS_Automator_Setup.exe",
+  "sha256": "6995f58b0087591f4870b2787b87ce2add807ee4f2f2cd8d044a8dcc26928bfe",
+  "release_notes": "১. নিরাপদ রেকর্ড (Y) স্ক্যান দ্রুত: পাতা এলেই পড়ে নেয়\n২. প্রথমবার স্ক্যানের সংখ্যা পোর্টালের সাথে মিলিয়ে দেখুন"
 }

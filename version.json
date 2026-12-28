@@ -1,6 +1,6 @@
 {
-  "latest_version": "5.6.0",
-  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v5.6.0/iBAS_Automator_Setup.exe",
-  "sha256": "c0164ad2ea81a4ae86d9b6d8f48486a68914b5b33e97c437e1cafdc1a7910100",
-  "release_notes": "১. পেনশনার এরিয়ার বিল ও নিরাপদ রেকর্ড (Y) অনুমোদনে এখন একসাথে ২০টি পর্যন্ত অনুমোদন যায়\n২. প্রথমবার '১টি বিল পরীক্ষা' দিয়ে, তারপর ২০-৩০টি চালিয়ে পোর্টালে মিলিয়ে দেখুন\n৩. সার্ভার আটকে গেলে কিছু বিল 'যাচাই প্রয়োজন' হতে পারে"
+  "latest_version": "5.7.0",
+  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v5.7.0/iBAS_Automator_Setup.exe",
+  "sha256": "4fc0b4f3041fc59dd1b7fc00d0964d44912033160be7ce2b4173eee3160330f7",
+  "release_notes": "১. নিরাপদ রেকর্ড অনুমোদনে (Y) এখন পাতার সব Y রেকর্ডের Approve একসাথে চাপা হয়\n২. লাল সারি ও Y ছাড়া অন্য কিছু লেখা সারি বাদ যায়\n৩. প্রথমবার স্ক্যানের সংখ্যা ও ফলাফল পোর্টালে মিলিয়ে দেখুন"
 }

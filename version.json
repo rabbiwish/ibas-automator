@@ -1,6 +1,6 @@
 {
-  "latest_version": "5.7.2",
-  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v5.7.2/iBAS_Automator_Setup.exe",
-  "sha256": "6995f58b0087591f4870b2787b87ce2add807ee4f2f2cd8d044a8dcc26928bfe",
-  "release_notes": "১. নিরাপদ রেকর্ড (Y) স্ক্যান দ্রুত: পাতা এলেই পড়ে নেয়\n২. প্রথমবার স্ক্যানের সংখ্যা পোর্টালের সাথে মিলিয়ে দেখুন"
+  "latest_version": "5.8.0",
+  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v5.8.0/iBAS_Automator_Setup.exe",
+  "sha256": "92171346ba6b5d6b9ea9cf01b685aeeebf02f4b28f35c3448747147360a73d71",
+  "release_notes": "নতুন কাজ: পেনশনার এরিয়ার বিল EFT অর্ডার (পে স্কেল ২০২৬)। EFT Date দিয়ে স্ক্যান করুন, সব পাতার বিলে একসাথে ২০টি পর্যন্ত Generate চাপা হয়। প্রথমবার ১টি বিল পরীক্ষা করে পোর্টালে EFT Reference মিলিয়ে নিন।"
 }

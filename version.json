@@ -1,6 +1,6 @@
 {
-  "latest_version": "5.9.0",
-  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v5.9.0/iBAS_Automator_Setup.exe",
-  "sha256": "2f539bbd35c2393320b82fd14d6e64cd64d7730732f1baf6f2367b573421fa32",
-  "release_notes": "নিরাপদ রেকর্ড অনুমোদন (Y) নতুন করে করা হয়েছে। সব পাতার তালিকা একসাথে আনা হয়, আর বাছাই করা রেকর্ডের অনুমোদনের অনুরোধ সরাসরি পোর্টালে যায়। লাল বা Y ছাড়া রেকর্ড ধরে না। প্রথমবার ১টি, তারপর ২০-৩০টি চালিয়ে পোর্টালে মিলিয়ে নিন।"
+  "latest_version": "5.10.0",
+  "download_url": "https://github.com/rabbiwish/ibas-automator/releases/download/v5.10.0/iBAS_Automator_Setup.exe",
+  "sha256": "1a98a724fc1da0e6fd30e0f3e0f7a0d5da0069669a8a962845de225af14c23c8",
+  "release_notes": "নতুন কাজ: মাসিক পেনশন EFT অর্ডার (ব্যাচ)। Fiscal Year, Month, EFT Date ও কত পাতা বেছে দিলে একসাথে ২,০০০টি পর্যন্ত বিল বাছাই করে ১০০টি করে Generate পাঠায়। EFT Date নিজে দেখে দিন। প্রথমবার ১টি, তারপর ১ পাতা চালিয়ে পোর্টালে মিলিয়ে নিন।"
 }
